@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gultall — An operating system designed by a human, a bunch of agents, and a five-year-old</title>
+    <meta name="description"
+        content="Explore an open-source x86-64 desktop OS built with AI agents, see it running on a ThinkPad, and boot it in QEMU.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gultall.github.io/">
+    <meta property="og:title" content="Gultall – An open-source desktop OS built with AI agents">
+    <meta property="og:description" content="Designed by a human, coded by AI agents, and tested by a five-year-old. See Gultall running on a ThinkPad and try it in QEMU.">
+    <meta property="og:image" content="https://gultall.github.io/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Gultall and its desktop running on a ThinkPad, framed by an illustrated mountain landscape.">
+    <script src="share.js" defer></script>
+    <link rel="icon" href="pine.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="tour.js" defer></script>
+</head>
+
+<body id="home">
+    <header>
+        <nav class="wrap">
+            <a class="brand" href="#home"><img src="pine.svg" alt="">Gultall</a>
+            <a href="#explore">Explore</a>
+            <a href="#experiment">The experiment</a>
+            <a href="https://github.com/gultall/gultall/tree/master/docs">Docs ↗</a>
+            <a class="source" href="https://github.com/gultall/gultall">GitHub ↗</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="wrap intro">
+                <div>
+                    <h1>Gultall</h1>
+                    <p class="lead">An open-source operating system designed by a human, coded by AI agents, and tested by a five-year-old.</p>
+                    <div class="links"><a class="button" href="#try">Try Gultall <span>→</span></a><a
+                            href="#experiment">Read the story ↓</a></div>
+                </div>
+                <figure>
+                    <a id="zoom" href="images/thinkpad-system.png" target="_blank" rel="noopener"
+                        aria-label="Open full-size screenshot in a new tab">
+                        <img id="screen" src="images/thinkpad-system.png" width="1920" height="1080"
+                            alt="System Properties over the Riverbend wallpaper on a ThinkPad P16 Gen 2">
+                    </a>
+                    <figcaption><span id="count">01 / 07</span><span id="caption" aria-live="polite">System
+                            Properties</span>
+                        <div id="controls" hidden><button aria-label="Previous screenshot">←</button> <button
+                                aria-label="Next screenshot">→</button></div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="wrap block" id="explore">
+            <p class="label">Explore the OS</p>
+            <h2>Inside Gultall</h2>
+            <div class="features">
+                <article><img src="images/file-manager.png" alt="">
+                    <h3>A familiar desktop</h3>
+                    <p>Gultall looks like a classic desktop operating system, because it's meant to feel like one.</p><a
+                        href="https://github.com/gultall/gultall/blob/master/docs/using/desktop.md">Desktop guide ↗</a>
+                </article>
+                <article><img src="images/terminal.png" alt="">
+                    <h3>Native development</h3>
+                    <p>Gultall comes with a C/C++ toolchain, Lua, MicroPython and JavaScript. App Studio lets you visually design and build graphical applications in TypeScript.</p><a
+                        href="https://github.com/gultall/gultall/tree/master/docs/development">Developer tools ↗</a>
+                </article>
+                <article><img src="images/resource-monitor.png" alt="">
+                    <h3>Under the hood</h3>
+                    <p>Gultall runs on a custom 64-bit SMP kernel with an object-based architecture, capabilities and message-based IPC. It supports multiple filesystems, USB devices and NVMe storage.</p><a
+                        href="https://github.com/gultall/gultall/tree/master/docs/architecture">Architecture ↗</a>
+                </article>
+                <article><img src="images/scopa.png" alt="">
+                    <h3>Time to play</h3>
+                    <p>Inspired by the lead tester (my five year old son). Try a sandbox game. Enjoy a leisurely drive. Or learn Neapolitan Scopa.</p><a href="images/games.png">See the games ↗</a>
+                </article>
+            </div>
+        </section>
+        <section id="experiment">
+            <div class="wrap block split">
+                <div>
+                    <p class="label">The experiment</p>
+                    <h2>What does it take to build an OS with AI agents?</h2>
+                    <img class="banner" src="images/panorama.png"
+                        alt="Gultall boot artwork with a mountain lake at sunset">
+                </div>
+                <div>
+                    <p>I wrote an <a href="https://github.com/egranata/puppy">operating system</a> by hand before. This time, I set out to try something else. I wanted to learn agentic engineering. So, I had AI write an OS.</p>
+                    <p>After a few false starts, I found a few things that worked.</p>
+                    <ul>
+                        <li>I crafted an overall <a href="https://github.com/gultall/gultall/blob/master/VISION.md">vision</a> and partnered with an AI agent to turn it into concrete milestones.</li>
+                        <li>I tested on physical hardware the agents couldn't directly access, making it harder for them to overfit their implementations to the emulator.</li>
+                        <li>My son joined in the fun, mashed some keys, caused some crashes, and asked me to build him games.</li>
+                        <li>I gave different agents different incentives. I told some to <a href="https://github.com/gultall/gultall/blob/master/IMPL_AGENT.md">write code</a>. I told some to <a href="https://github.com/gultall/gultall/blob/master/REVIEW_AGENT.md">break it</a>. And some to <a href="https://github.com/gultall/gultall/blob/master/FIXUP_AGENT.md">patch things up</a>.</li>
+                    </ul>
+                    <div class="links"><a href="https://github.com/gultall/history">Read the full story
+                            ↗</a><a href="https://github.com/gultall/history/tree/main/stories">Explore the engineering stories ↗</a></div>
+                </div>
+            </div>
+        </section>
+        <section class="wrap block split" id="try">
+            <div>
+                <p class="label">Getting started</p>
+                <h2>Try Gultall</h2>
+                <p>Gultall is experimental. Hardware support is limited, and networking and audio aren’t available yet.
+                    I recommend trying it in a virtual machine first.</p>
+                <p>To run Gultall in QEMU, start with an x86-64 Linux machine with KVM. I recommend at least
+                    <strong>25 GiB of free disk space</strong>. The first build also compiles the native toolchain,
+                    so give it some time.</p>
+                <a class="button"
+                    href="https://github.com/gultall/gultall/blob/master/docs/getting-started/linux.md">Fedora &amp;
+                    Ubuntu setup <span>↗</span></a>
+            </div>
+            <div>
+                <p>After cloning the OS and installing dependencies, run these commands in Bash from the repository
+                    root.</p>
+                <pre><code>source tools/setup/env.sh
+just build
+just run 4 4G gtk</code></pre>
+                <p>Switch to QEMU’s <strong>second display</strong>, open Menu → Terminal and type <code>fetch</code>.
+                    Use <code>shutdown</code> to finish.</p>
+                <p>To return to the same disk, run <code>just run 4 4G gtk</code>. In each new Bash session,
+                    run <code>source tools/setup/env.sh</code> from the repository root first.</p>
+                <p><strong>Running <code>just build</code> again replaces the virtual disk and erases the files
+                        you saved on it.</strong></p>
+                <a href="https://github.com/gultall/gultall/tree/master/docs/getting-started">Other VMs and hardware
+                    ↗</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <section class="wrap share" aria-labelledby="share-title">
+            <h2 id="share-title">Share Gultall</h2>
+            <div class="share-actions">
+                <button id="copy-link" type="button" hidden>
+                    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <rect x="7" y="7" width="11" height="11" rx="2"/>
+                        <path d="M4 13a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2"/>
+                    </svg>
+                    <span aria-live="polite">Copy link</span>
+                </button>
+                <a href="https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgultall.github.io%2F&amp;t=Gultall+%E2%80%93+An+open-source+desktop+OS+built+with+AI+agents" target="_blank" rel="noopener noreferrer">Hacker News <span aria-hidden="true">↗</span></a>
+                <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgultall.github.io%2F&amp;title=Gultall+%E2%80%93+An+open-source+desktop+OS+built+with+AI+agents" target="_blank" rel="noopener noreferrer">Reddit <span aria-hidden="true">↗</span></a>
+                <a href="https://bsky.app/intent/compose?text=Gultall+%E2%80%93+An+open-source+desktop+OS+built+with+AI+agents+https%3A%2F%2Fgultall.github.io%2F" target="_blank" rel="noopener noreferrer">Bluesky <span aria-hidden="true">↗</span></a>
+            </div>
+            <label id="manual-copy" hidden>Copy this address <input type="text" readonly></label>
+        </section>
+        <div class="wrap"><a class="brand" href="#home"><img src="pine.svg" alt="">Gultall</a><a
+                href="https://github.com/gultall/gultall/milestones">Roadmap ↗</a><a
+                href="https://github.com/gultall/gultall/blob/master/CONTRIBUTING.md">Contribute ↗</a></div>
+    </footer>
+</body>
+
+</html>
